@@ -1,11 +1,15 @@
 # Token Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/lwher200-arch/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/lwher200-arch/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A token launch radar: it reads a frozen snapshot of the protocol universe
 (DefiLlama data, 758 protocols), ranks every pre-token protocol by an implied
 value, and hands in a dashboard a reader can use — a board, a detail view for
 each protocol, filters, and a farm plan per protocol.
 
-Entered on [make.fun](https://make.fun/bounty/token-radar-01) as
+Entered on [make.fun](https://make.fun/?ref=75k23xv8&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) as
 `token-radar-01`.
 
 ## Run it
@@ -38,7 +42,7 @@ so a reader can move the dials and see the ranking move.
 
 ## The board
 
-289 rows: the snapshot's 40 watchlist protocols plus every other rankable
+198 rows: the snapshot's 40 watchlist protocols plus every other rankable
 pre-token protocol below the floor. Live-token protocols are kept apart and
 shown with the market's own values. Each row carries a six-step farm plan
 derived from its category, chains, TVL and age, with a cost and a time per
